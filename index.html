@@ -20,6 +20,7 @@
     <img id="preview" alt="Your item" style="display:none">
   </label>
   <input type="file" id="photo" accept="image/*" capture="environment">
+  <p class="hint" style="margin:10px 0 0;text-align:center">Your photo is sent to an AI service to name and price your item.</p>
   <div class="ai-status" id="aiStatus" style="display:none">
     <span class="spinner" id="aiSpin"></span><span id="aiMsg">AI is looking at your item...</span>
   </div>
@@ -28,14 +29,14 @@
 <!-- STEP 2: PRICES -->
 <section class="card" id="priceCard" style="display:none">
   <h2>Price check <span class="tag" id="aiPriceTag" style="display:none"></span></h2>
-  <p class="hint">Used = what buyers actually paid. New = what stores charge.</p>
+  <p class="hint">Used buttons open sold listings. Amazon and Walmart open search results, not exact matches. AI prices are estimates, not live prices.</p>
   <div class="group-label">Used prices (sold)</div>
   <div class="pillrow">
     <a class="pill" id="vintedLink" target="_blank" rel="noopener"><span>Vinted</span></a>
     <a class="pill" id="mercariLink" target="_blank" rel="noopener"><span>Mercari</span></a>
     <a class="pill" id="ebayLink" target="_blank" rel="noopener"><span>eBay</span></a>
   </div>
-  <div class="group-label">New prices (reference)</div>
+  <div class="group-label">New prices (search links)</div>
   <div class="pillrow">
     <a class="pill new" id="amazonLink" target="_blank" rel="noopener"><span>Amazon</span></a>
     <a class="pill new" id="walmartLink" target="_blank" rel="noopener"><span>Walmart</span></a>

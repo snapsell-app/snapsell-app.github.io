@@ -127,7 +127,7 @@ async function runAI(f){
       if(j.blurb&&!notes.value)notes.value=j.blurb;
       var tag=$('aiPriceTag');
       if(j.price_low&&j.price_high){
-        tag.textContent='AI suggests $'+Math.round(j.price_low)+' - $'+Math.round(j.price_high)+' used';
+        tag.textContent='Estimate: $'+Math.round(j.price_low)+' - $'+Math.round(j.price_high)+' used (AI guess)';
         tag.style.display='inline-block';
         if(!price.value)price.value=Math.round((j.price_low+j.price_high)/2);
       }
