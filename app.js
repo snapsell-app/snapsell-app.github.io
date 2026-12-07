@@ -95,10 +95,10 @@ function img64(f){
     var img=new Image();
     img.onload=function(){
       var c=document.createElement('canvas');
-      var s=Math.min(1,800/Math.max(img.width,img.height));
+      var s=Math.min(1,560/Math.max(img.width,img.height));
       c.width=img.width*s;c.height=img.height*s;
       c.getContext('2d').drawImage(img,0,0,c.width,c.height);
-      res(c.toDataURL('image/jpeg',0.8).split(',')[1]);
+      res(c.toDataURL("image/jpeg",0.72).split(',')[1]);
     };
     img.onerror=rej;
     img.src=URL.createObjectURL(f);
